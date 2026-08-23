@@ -12,7 +12,7 @@ Ejemplo de arquitectura full-stack que implementa un CRUD de ventas centrado en 
 
 * **Lógica de Negocio Transaccional:** Flujo diseñado para la creación y eliminación de items en caliente antes del guardado definitivo, garantizando la integridad e inmutabilidad de las ventas una vez registradas en la base de datos.
 * **Paginación desde el Servidor:** Implementación de paginación eficiente a nivel de API para optimizar el rendimiento y la transferencia de datos.
-* **Manejo Global de Excepciones:** Middleware centralizado para la captura de errores, evitando fugas de información de infraestructura hacia el cliente.
+* **Manejo de Excepciones:** La API implementa validaciones en los DTOs y controladores, devolviendo respuestas estandarizadas en caso de errores.
 * **Estandarización de Respuestas:** Formato de respuesta unificado y consistente para todas las peticiones de la API (éxitos y errores).
 * **Validación de Datos:** Capa de validación estricta de entradas de datos con mensajes de error personalizados y claros para el usuario.
 
